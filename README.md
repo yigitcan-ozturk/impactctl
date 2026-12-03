@@ -221,3 +221,7 @@ Contributions, edge cases and real-world examples are welcome.
 ## License
 
 MIT
+
+## Commercial support and collaboration
+
+For scoped engineering support, integration enquiries or technical collaboration, contact **info@pamilanga.com** or visit [PAMILANGA LIMITED](https://www.pamilanga.com). Existing license terms remain unchanged.
